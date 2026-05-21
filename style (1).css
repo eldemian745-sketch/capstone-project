@@ -1,0 +1,89 @@
+body{
+background-color:#6155f5 ;
+}
+x
+.container{
+
+    display:grid;
+}
+
+.containter2{
+   display:grid;
+}
+
+.container3{
+    display:grid;
+}
+
+.container4{
+    display:grid;
+}
+
+
+nav img{
+    clip-path: circle(50%);
+    width: 55px;
+    height:auto;
+    margin-left:auto;
+}
+
+h1{
+    font: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    
+}
+
+
+
+
+nav ul{
+    
+      list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display:flex;
+  width:33%;
+  
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    overflow:visible;
+}
+
+ nav ul li a {
+  display: block;
+  color: purple;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  padding: 14px 16px;
+  text-decoration: none;
+    background-color: white;
+    border-radius:10px;
+}
+
+nav div{
+    width:33%;
+    text-align:right;
+    align-items:right;
+    align-content:right;
+
+}
+
+ nav ul li a:hover {
+  background-color: #111111;
+}
+
+#title{
+  
+width:33%;
+    text-align:center;
+
+}
+
+
+
+
+
+
